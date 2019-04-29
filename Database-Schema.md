@@ -20,6 +20,14 @@
 | occupancy | integer | not null |
 | date  | date  | not null |
 
+## images
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| spot_id  | integer  | not null, indexed |
+| img_url  | string  | not null, |
+
 ## users
 
 | column name  | data type | details |
