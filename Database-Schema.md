@@ -9,7 +9,6 @@
 | host_id | integer | not null |
 | name | string | not null |
 | description | text | not null |
-| img_url | string | not null |
 | lng | float | not null |
 | lat | float | not null |
 | street_address | string | not null |
