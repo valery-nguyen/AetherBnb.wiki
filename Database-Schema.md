@@ -6,37 +6,78 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key |
+| host_id | integer | not null |
 | name | string | not null |
+| description | text | not null |
+| img_url | string | not null |
 | lng | float | not null |
 | lat | float | not null |
+| street_address | string | not null |
+| city | string | not null |
+| state | string | not null |
+| zip | integer | not null |
+| price | float | not null |
 | occupancy | integer | not null |
-
-| created_at  | date  | not null |
-
-
-
-
-
-
-
-
-
-
-
-
-
+| date  | date  | not null |
 
 ## users
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| username  | string  | not null, indexed, unique  |
+| handle  | string  | not null, indexed, unique  |
 | email  | string  | not null, indexed, unique  |
-| password_digest  | string  | not null  |
-| session_token  | string  | not null, indexed, unique  |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  |
+| password  | string  | not null  |
+| date  | date  | not null  |
+
+## bookings
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed |
+| spot_id  | integer  | not null, indexed |
+| start_date | date | not null |
+| end_date | date | not null |
+| date  | date  | not null  |
+
+## reviews
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed |
+| spot_id  | integer  | not null, indexed |
+| rating | integer | not null |
+| body | text | not null |
+| title | string | not null |
+| date  | date  | not null  |
+
+## messages
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| sender_id  | integer  | not null, indexed |
+| receiver_id  | integer  | not null, indexed |
+| body | text | not null |
+| title | string | not null |
+| date  | date  | not null  |
+
+## profiles
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed |
+| description | text |  |
+| date  | date  | not null  |
+
+
+
+
+
+
 	
 MAYBE
 potential notification settings
