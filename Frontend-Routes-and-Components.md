@@ -4,10 +4,10 @@ Our components are organized as follows:
 * `Root`
   - `App`
     - `Header`
+      - `HeaderSearchForm`
     - (main component goes here)
-    - `Side Nav`
 
-The following routes, defined in App, will render components between NavBar and Footer.
+The following routes, defined in App, will render components nested under the main component:
 
 * `/`
   - `Splash`
@@ -15,14 +15,23 @@ The following routes, defined in App, will render components between NavBar and 
   - `SessionForm`
 * `/signup`
   - `SessionForm`
-* `/channels/:channelName` (Protected, require membership)
+* `/spots`
+  - `SpotsIndex`
+  - `SpotsIndexItem`
+* `/spots/:spot_id`
+  - `SpotItem`
+  - `ReviewIndex`
+    -ReviewIndexItem`
+  - `ReviewForm`
+  - `BookingForm`
+  - `HostProfile`
+* `/users/:user_id`
+  - `UserProfile`
+* `/inbox`
   - `MessageIndex`
   - `MessageIndexItem`
-* `/channels/:channelName/messages/new`
-  - `MessageForm`
-* `/channels/:channelName/messages/:messageId`
-  - `MessageShow`
-* `/channels/:channelName/messages/edit`
+* `/inbox/:message_id`
+  - `MessageItem`
   - `MessageForm`
 * `/users/:userId`
   - `ProfileComponent`
