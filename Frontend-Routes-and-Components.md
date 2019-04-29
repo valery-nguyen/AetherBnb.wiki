@@ -5,6 +5,7 @@ Our components are organized as follows:
   - `App`
     - `Header`
       - `HeaderSearchForm`
+        - `FormOptions`
     - (main component goes here)
 
 The following routes, defined in App, will render components nested under the main component:
