@@ -62,7 +62,14 @@
 
   ui: {
     loading: true/false,
-    active_search: true/false
+    active_search {
+      active: true,
+      start_date: 5/23/19,
+      end_date: 5/26/19,
+      guest_count: 2,
+      price_min: 100,
+      price_max: 200
+    }
   },
   errors: {
     login: ["Incorrect username/password combination"],
