@@ -1,6 +1,31 @@
 
 # Database Schema
 
+## spots
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key |
+| name | string | not null |
+| lng | float | not null |
+| lat | float | not null |
+| occupancy | integer | not null |
+
+| created_at  | date  | not null |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## users
 
 | column name  | data type | details |
