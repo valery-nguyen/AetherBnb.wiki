@@ -1,15 +1,19 @@
 # Backend Routes
+
 ## HTML
 * `GET /` `StaticPagesController#root` (INDEX.JS?!?)
 ## API Endpoints
+
 ### `users`
 * `GET /api/users/:user_id` - returns an individual user
 * `POST /api/users/register` - registers a new user
 * `POST /api/users/login` - logs in the user
+* `PATCH /api/users/:user_id` - updates an individual user
 
 ### `spots`
 * `GET /api/spots` - returns all spots and their associated bookings and reviews
 * `GET /api/spots/:spot_id` - returns an individual spot, plus its associated reviews, bookings and host
+
 ### `review`
 * `POST /api/reviews` - creates a new review
 ### `bookings`
