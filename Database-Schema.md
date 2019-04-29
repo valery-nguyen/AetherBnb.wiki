@@ -64,11 +64,3 @@
 | title | string | not null |
 | date  | date  | not null  |
 
-## profiles
-
-| column name  | data type | details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed |
-| description | text |  |
-| date  | date  | not null  |
