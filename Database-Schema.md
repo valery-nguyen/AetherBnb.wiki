@@ -17,7 +17,7 @@
 | zip | integer | not null |
 | price | float | not null |
 | occupancy | integer | not null |
-| date  | date  | not null |
+| created_at  | datetime  | not null |
 
 ## images
 
@@ -25,7 +25,7 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
 | spot_id  | integer  | not null, indexed |
-| img_url  | string  | not null, |
+| created_at  | datetime  | not null |
 
 ## users
 
@@ -36,7 +36,7 @@
 | email  | string  | not null, indexed, unique  |
 | password  | string  | not null  |
 | description | text | |
-| date  | date  | not null  |
+| created_at  | datetime  | not null |
 
 ## bookings
 
@@ -47,7 +47,7 @@
 | spot_id  | integer  | not null, indexed |
 | start_date | date | not null |
 | end_date | date | not null |
-| date  | date  | not null  |
+| created_at  | datetime  | not null |
 
 ## reviews
 
@@ -59,7 +59,7 @@
 | rating | integer | not null |
 | body | text | not null |
 | title | string | not null |
-| date  | date  | not null  |
+| created_at  | datetime  | not null |
 
 ## messages
 
@@ -70,5 +70,4 @@
 | receiver_id  | integer  | not null, indexed |
 | body | text | not null |
 | title | string | not null |
-| date  | date  | not null  |
-
+| created_at  | datetime  | not null |
