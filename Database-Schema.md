@@ -28,6 +28,7 @@
 | handle  | string  | not null, indexed, unique  |
 | email  | string  | not null, indexed, unique  |
 | password  | string  | not null  |
+| description | text | |
 | date  | date  | not null  |
 
 ## bookings
