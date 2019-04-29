@@ -1,16 +1,20 @@
 # Backend Routes
 ## HTML
-* `GET /` `StaticPagesController#root`
+* `GET /` `StaticPagesController#root` (INDEX.JS?!?)
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
-* `POST /api/users` - sign up
-### `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
-### `channels`
-* `GET /api/channels/channelId` - returns messages for the given channel (filtered by data/params)
-* `GET /api/channels/:channelId/messages/:messageId` - returns message
-* `POST /api/channels/:channelId/messages/new` - creates a message
-* `PATCH /api/channels/:channelId/messages/:messageId` - edit a message
-* `DELETE /api/channels/:channelId/messages/:messageId` - remove a message
+* `GET /api/users` - returns all users
+* `GET /api/users/:user_id` - returns an individual user, plus its associated profile, bookings, messages and reviews
+* `POST /api/users/register` - registers a new user and creates a new profile for them
+* `POST /api/users/login` - logs in the user
+* `PATCH /api/users/:user_id/ - updates a user and their profile
+### `spots`
+* `GET /api/spots` - returns all spots and their associated bookings and reviews
+* `GET /api/spots/:spot_id` - returns an individual spot, plus its associated reviews, bookings and host
+### `review`
+* `POST /api/reviews` - creates a new review
+### `bookings`
+* `POST /api/bookings` - creates a new booking
+### `messages`
+* `POST /api/messages` - creates a new message
+
