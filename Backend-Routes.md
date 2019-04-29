@@ -8,7 +8,7 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-### `chirps`
+### `channels`
 * `GET /api/channels/channelId` - returns messages for the given channel (filtered by data/params)
 * `GET /api/channels/:channelId/messages/:messageId` - returns message
 * `POST /api/channels/:channelId/messages/new` - creates a message
